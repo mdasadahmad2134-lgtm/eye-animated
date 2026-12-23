@@ -257,7 +257,7 @@ class AnimatedEye:
                     iris_radius,
                 )
                 if color is None:
-                    color = "#174b2d" if row_index % 3 else "#238343"
+                    color = "#ffffff"
                 elif color == "#170f18":
                     color = "#a94e71" if (start + row_index) % 4 == 0 else "#43283c"
                 self.canvas.create_text(
