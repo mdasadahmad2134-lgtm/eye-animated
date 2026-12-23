@@ -1,6 +1,6 @@
 # Animated Eye
 
-Tkinter ke saath banaya gaya animated eye effect. Yeh project code text, stars, eye opening, blinking aur zoom animation show karta hai.
+An animated eye effect built with Tkinter. The project combines code-style text, stars, eye opening and closing, blinking, and pupil zoom animations.
 
 ## Features
 
@@ -13,18 +13,18 @@ Tkinter ke saath banaya gaya animated eye effect. Yeh project code text, stars, 
 ## Requirements
 
 - Python 3
-- Tkinter support (Python installation ke saath included hona chahiye)
+- Tkinter support (usually included with Python)
 
 ## Run
 
-Repository clone karne ke baad:
+Clone the repository, then run:
 
 ```bash
-cd demoPhy
+cd eye-animated
 python3 animated_eye.py
 ```
 
 ## Controls
 
-- `Space`: Animation pause/resume kare
-- `Escape`: Window close kare
+- `Space`: Pause or resume the animation
+- `Escape`: Close the window
